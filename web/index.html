@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保号表 IDSheet · 货号与长编号原样导出 Excel</title>
+<link rel="icon" href="48.png"><link rel="stylesheet" href="ui.css">
+<script defer src="book.js"></script><script defer src="read.js"></script><script defer src="ui.js"></script></head>
+<body><main>
+<header><img width="36" height="36" src="48.png" alt=""><b>保号表</b><span>IDSheet</span><a href="privacy.html" target="_blank" rel="noopener noreferrer">隐私说明 ↗</a></header>
+<section class="intro"><small>01 / 本地转换</small><h1>把货号原样带进 Excel</h1>
+<p>粘贴表格或打开 UTF-8 文件。每个单元格都按文本写入，保留前导零和长编号。</p></section>
+<section class="pad">
+<div class="bar"><button hidden id="read">读取本页表格</button><button id="file">打开 CSV / TSV</button><input type="file" id="pick" hidden accept=".csv,.tsv,.txt"><button id="demo">试用示例</button><button id="clear">清空</button></div>
+<textarea id="source" aria-label="表格文本" placeholder="在这里粘贴表格　Ctrl + V" spellcheck="false" autocomplete="off"></textarea>
+<div class="bar"><label>分隔符 <select id="sep"><option value="">自动识别</option><option value="tab">制表符</option><option value=",">逗号</option><option value=";">分号</option><option value="|">竖线</option></select></label>
+<select aria-label="选择表格" id="list" hidden></select>
+<span id="origin">等待读入</span></div></section>
+<section class="preview">
+<div class="bar"><strong id="size">数据预览</strong><label hidden id="fillbox"><input type="checkbox" id="fill">展开合并格并填值</label><span id="count"></span></div>
+<div id="grid" tabindex="0" aria-label="数据预览区"></div>
+<p id="status" role="status">示例含长编号、前导零、日期样式的货号。试用后可随时清空。</p>
+</section>
+<footer><div><b>Excel 工作簿</b><br><span>仅在本机生成 · 不上传</span></div><button id="save" disabled>导出 .xlsx　↓</button></footer>
+<p class="note">不含图片和公式。只能保留输入时已有的字符，无法恢复源数据中已经丢失的数字。</p>
+<aside><h2>每个月都要整理同一张报表？</h2>
+<p>七格纸提供固定格式适配。比如把供应商的“商品编码、色号、订单号”重排成仓库要的列名与顺序，保留原编号。免费转换不受影响。</p>
+<p><b>参考 39 元 / 月</b> · 一种输入格式、一套输出模板，含当月一次字段调整。按月确认，不自动续费。先用虚构样例核对可行性，范围与费用另行确认。</p>
+<a href="https://github.com/arphyiii-hub/id-sheet/issues/new?template=mapping.md" rel="noreferrer" target="_blank">公开询价，只发虚构数据 ↗</a></aside>
+<p class="note">七格纸 · AI 辅助开发　<a href="https://github.com/arphyiii-hub/id-sheet" rel="noreferrer" target="_blank">浏览器扩展与使用说明 ↗</a></p>
+</main></body></html>
